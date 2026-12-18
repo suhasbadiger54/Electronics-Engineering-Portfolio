@@ -2,7 +2,7 @@
 
 **Suhas Badiger | Electronics & Communication Engineering | 2027**
 
-## About Mev
+## About Me
 
 I am an Electronics and Communication Engineering student with a strong interest in analog electronics, audio engineering, embedded systems and practical hardware development.
 
