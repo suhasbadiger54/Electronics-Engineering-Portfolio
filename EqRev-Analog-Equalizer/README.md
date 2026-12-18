@@ -1,61 +1,43 @@
-# EqRev | 7-Band Analog Graphic Equalizer
 
-## Project Overview
+# EqRev - 7-Band Analog Graphic Equalizer
 
-EqRev is a personal analog audio engineering project designed to provide independent control over seven frequency bands of an audio signal.
+## Overview
 
-The project was developed to explore active filter design, frequency response, audio signal processing and practical analog circuit implementation.
+EqRev is a personal analog audio engineering project developed to understand and implement frequency-selective audio signal processing using operational amplifiers.
 
-## Technical Specifications
+The equalizer was initially designed with ten frequency bands and later reduced to seven to simplify physical implementation on perfboard.
 
-- Equalizer type: 7-band analog graphic equalizer
-- Filter topology: Multiple-feedback active bandpass filters
-- Operational amplifier: NE5532
-- Power supply: Dual-rail DC supply
-- Construction: Perfboard prototype
-- Simulation: LTspice
-- PCB design: KiCad
+## Technical Implementation
+
+- Multiple Feedback (MFB) second-order active band-pass filters
+- NE5532 low-noise operational amplifiers
+- Individual frequency-band gain adjustment
+- Linear-taper potentiometers
+- Dual-rail power supply
+- Power supply decoupling
 
 ## Design and Development
 
-- Designed individual active bandpass filter stages.
-- Simulated frequency response, gain and Q-factor using LTspice.
-- Assembled the analog circuit on perfboard.
-- Tested filter responses using an oscilloscope and function generator.
-- Designed a custom PCB layout using KiCad.
+1. Calculated filter component values based on the desired frequency response.
+2. Simulated filter stages using LTspice.
+3. Designed the schematic and PCB layout using KiCad.
+4. Assembled the prototype on perfboard.
+5. Tested frequency responses using a function generator and oscilloscope.
 
-## Hardware and Tools
+## Tools Used
 
-- NE5532 operational amplifiers
-- Resistors and capacitors
-- Potentiometers
-- Perfboard
+- LTspice
+- KiCad
 - Oscilloscope
 - Function generator
-- Dual-rail laboratory power supply
+- Dual-rail DC power supply
+- Digital multimeter
+- Soldering equipment
 
-## Skills Demonstrated
+## Limitations and Future Improvements
 
-- Analog circuit design
-- Active filter design
-- Audio frequency response analysis
-- Circuit simulation
-- Component selection
-- Soldering and prototyping
-- Laboratory testing
-- PCB layout design (partial)
+The perfboard implementation exhibited minor noise and hum. Potential improvements include optimized grounding, shorter signal interconnections, improved shielding and fabrication of a dedicated PCB.
 
 ## Project Status
 
-- [x] Circuit design
-- [x] LTspice simulation
-- [x] Perfboard assembly
-- [x] Laboratory validation
-- [x] PCB layout design (partial)
-- [ ] PCB fabrication
-
-## Author
-
-Suhas Dundappa Badiger
-
-Electronics and Communication Engineering
+Physical proof-of-concept prototype completed. PCB fabrication remains a planned improvement.
